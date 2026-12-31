@@ -1,6 +1,6 @@
-# Saveo — Free Online TikTok & Facebook Video Downloader
+# Saveo - Free Online TikTok & Facebook Video Downloader
 
-**Saveo** ([saveo.video](https://saveo.video/)) is a fast, lightweight, browser-based media utility for saving public TikTok and Facebook videos in original HD MP4 quality or clean MP3 audio — with no app installation, no browser extensions, and no account login required.
+**Saveo** ([saveo.video](https://saveo.video/)) is a fast, lightweight, browser-based media utility for saving public TikTok and Facebook videos in original HD MP4 quality or clean MP3 audio - with no app installation, no browser extensions, and no account login required.
 
 ## Live Web App
 
